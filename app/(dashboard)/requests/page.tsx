@@ -51,3 +51,4 @@ export default async function RequestsPage() {
   return <RequestsPageClient initialRequests={requests} userRole={session.user.role} />
 }
 
+

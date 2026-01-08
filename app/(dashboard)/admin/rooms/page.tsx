@@ -33,3 +33,4 @@ export default async function RoomsPage() {
   return <RoomsPageClient initialRooms={rooms} offices={offices} />
 }
 
+

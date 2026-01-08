@@ -32,3 +32,4 @@ export default async function NotificationsPage() {
   return <NotificationsPageClient initialNotifications={notifications} initialUnreadCount={unreadCount} />
 }
 
+

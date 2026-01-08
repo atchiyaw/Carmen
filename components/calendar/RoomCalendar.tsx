@@ -155,3 +155,4 @@ export default function RoomCalendar({ events, onEventClick }: RoomCalendarProps
   )
 }
 
+

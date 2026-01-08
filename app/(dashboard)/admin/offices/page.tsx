@@ -31,3 +31,4 @@ export default async function OfficesPage() {
   return <OfficesPageClient initialOffices={offices} users={users} />
 }
 
+

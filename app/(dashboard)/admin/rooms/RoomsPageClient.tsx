@@ -287,3 +287,4 @@ export default function RoomsPageClient({ initialRooms, offices }: RoomsPageClie
   )
 }
 
+

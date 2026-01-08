@@ -65,3 +65,4 @@ export default async function CalendarPage() {
   return <CalendarPageClient events={events} />
 }
 
+

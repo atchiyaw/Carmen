@@ -83,3 +83,4 @@ export default function CalendarPageClient({ events }: CalendarPageClientProps) 
   )
 }
 
+
